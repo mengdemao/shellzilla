@@ -2721,9 +2721,9 @@ vue-component-type-helpers@^3.3.14:
   integrity sha512-fhLDKk6EdiN0xDr8XBsA2ttK/hNjAGy7J7evAWF68/eWqDhYDuoqdnt3hZd6CCG7LWMfqElW2F3Qoqi7ZwAwyQ==
 
 vue-router@5:
-  version "5.7.0"
-  resolved "https://registry.yarnpkg.com/vue-router/-/vue-router-5.7.0.tgz#fc83a5272185d9ea8899f32da7948c324a407120"
-  integrity sha512-58FT+B+MIDJN3dKau4ACRms+gDJYm2P6/AZcRJelLdj3CCytMtqOCtUTWFuCMx6gkP4hM60719Z7WN3p0Bfcbw==
+  version "5.7.3"
+  resolved "https://registry.yarnpkg.com/vue-router/-/vue-router-5.7.3.tgz#7ac888b3f34274fc9a7db162bf3c9a97ebdc0917"
+  integrity sha512-laIsPU54BsEMCz7nsYj/8Aa9KtZgmFeLOj+Cgd35JmF+9bYMTbuaf0CINNo39dzB5u8JA9H/Xefzw9p6r+ZbIg==
   dependencies:
     "@vue-macros/common" "^3.1.4"
     "@vue/devtools-api" "^8.2.1"
