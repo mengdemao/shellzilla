@@ -338,12 +338,12 @@
   resolved "https://registry.yarnpkg.com/@commitlint/message/-/message-21.2.0.tgz#72cbca26f7b1b37da5c1e40644c673efbb0e193e"
   integrity sha512-YxGoiXD/HXNXLJPrQwE5poXa+XH0CBEm+mdvbHQP0g6MV/dmJyUFCzPNzZbxL93GvZ70TmtTK0Z0/IBpAqHv8g==
 
-"@commitlint/parse@^21.2.3":
-  version "21.2.3"
-  resolved "https://registry.yarnpkg.com/@commitlint/parse/-/parse-21.2.3.tgz#6c530c00e3fdb4ea574330c2b0b5ac3df6a1b335"
-  integrity sha512-Jt61QpF1xA88damCELe8I0FlDZPSpXNc8IhN7z5kZ0EcDYPjdZ+ZHPvsSXl69r2MIlLnNKeHhOn2cmVpziFE9w==
+"@commitlint/parse@^21.2.3", "@commitlint/parse@^21.3.0":
+  version "21.3.0"
+  resolved "https://registry.yarnpkg.com/@commitlint/parse/-/parse-21.3.0.tgz#63beabd685aea895d54aca5d385e7c0ee528d145"
+  integrity sha512-y1gy51vLPxfpagSDZfHqOfkpbHZBFKYk6PIe2uN7Qc+rxOpTAp1NstQSjbJ8DxiMkfeMtlCMuGC1QOf+HGVdEQ==
   dependencies:
-    "@commitlint/types" "^21.2.3"
+    "@commitlint/types" "^21.3.0"
     conventional-changelog-angular "^9.0.0"
     conventional-commits-parser "^7.0.0"
 
@@ -390,10 +390,10 @@
   dependencies:
     escalade "^3.2.0"
 
-"@commitlint/types@^21.2.3":
-  version "21.2.3"
-  resolved "https://registry.yarnpkg.com/@commitlint/types/-/types-21.2.3.tgz#004da63f916654309485f5c1ec4dcba8bd2ebe78"
-  integrity sha512-sGEA473TlCvhCGNoTBY9OXZVWdscIXdGt0dm8EpB+2MRfmt8LNh/X56P/T3nCtEB+eH5qGEa3odphSAoUxSfSQ==
+"@commitlint/types@^21.2.3", "@commitlint/types@^21.3.0":
+  version "21.3.0"
+  resolved "https://registry.yarnpkg.com/@commitlint/types/-/types-21.3.0.tgz#185c02af740aa228e9091ff83b4f5100a1d7b42a"
+  integrity sha512-3tg5Ea8vNvA1a1oBoyTcRXNJwVWZec9LBxud8XYmljNeYtya2ZToaGUyFlAfctiHIHDmf1Ijq5F8zXmnEY9r2w==
   dependencies:
     conventional-commits-parser "^7.0.0"
     picocolors "^1.1.1"
